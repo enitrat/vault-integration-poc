@@ -1,0 +1,20 @@
+{
+  "name": "zama-vault-integration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal, framework-agnostic reference for depositing into and withdrawing from a Zama confidential Morpho vault, using @zama-fhe/sdk + viem. Runnable with Bun.",
+  "scripts": {
+    "deposit": "bun run src/index.ts deposit",
+    "withdraw": "bun run src/index.ts withdraw",
+    "balance": "bun run src/index.ts balance"
+  },
+  "dependencies": {
+    "@zama-fhe/sdk": "3.1.0-alpha.15",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}
