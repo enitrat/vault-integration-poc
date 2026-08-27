@@ -55,8 +55,8 @@ export const NETWORKS: Record<NetworkName, VaultDeployment> = {
     confidentialAsset: "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
     confidentialShare: "0x7E93d5c150A2178B1fCde0278582Acf59478eA5f",
     morphoVault: "0x6AB54988261AEC573a2CA13cF802d3B1114f864C",
-    depositBatcher: "0x56E3CF41D18e58AF476C05e9B1705ac2b13862C9",
-    redeemBatcher: "0xe35C25a0F49c6cDC0771C459F1b0548D1E741774",
+    depositBatcher: "0x48758559c14d4d92b4C74A99660B6a8dbe85F53b",
+    redeemBatcher: "0xe94E9afdDd43a19C2914739e9279cb6Fe287BEb0",
   },
 
   mainnet: {
